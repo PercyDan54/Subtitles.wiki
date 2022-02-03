@@ -6,7 +6,7 @@ So here's how you can use them.
 Before you start, you may check [GitHub's document about collaborating with issues and pull requests](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests). But that's a bit too much for a beginner to read. So we'll talk about it in short.
 
 To begin, click the _Add file_ button in the [code section](https://github.com/PercyDan54/Subtitles), and select your option.
-You should be in the _create file_ or_ upload files_ page. It should tell you
+You should be in the _create file_ or _upload files_ page. It should tell you
 
 `You’re making changes in a project you don’t have write access to. Submitting a change will write it to a new branch in your fork PercyDan54/Subtitles so you can send a pull request.`
 
